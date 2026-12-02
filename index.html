@@ -2,69 +2,49 @@
 <html lang="vi">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101b26">
-  <meta name="description" content="Khám phá các dòng máy xúc Hyundai bánh xích, bánh lốp và mini. Xem thông tin sản phẩm và liên hệ tư vấn.">
-  <title>Máy xúc Hyundai | Sức mạnh cho mọi công trình</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#102d48">
+  <meta name="description" content="Khám phá các dòng máy xúc Hyundai bánh xích, bánh lốp và mini. Tư vấn lựa chọn máy theo nhu cầu công trình.">
+  <title>Máy xúc Hyundai Việt Nam | Giải pháp cho công trình</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/styles.css?v=catalog-3">
   <script defer src="/vendor/alpine.min.js"></script>
-  <script defer src="/app.js"></script>
+  <script defer src="/app.js?v=catalog-2"></script>
 </head>
 <body>
-  <div class="topline"><div class="container topline-inner"><span>Thiết bị mạnh mẽ · Sẵn sàng cho công trường</span><div class="topline-links"><a data-contact="phone" href="#contact">Gọi tư vấn</a><a href="/contact.html">Liên hệ</a></div></div></div>
-  <header class="site-header" x-data="{ menuOpen: false }">
-    <div class="container header-inner">
-      <a class="brand" href="/" aria-label="Máy xúc Hyundai, trang chủ"><span class="brand-mark">H</span><span class="brand-copy"><b>MÁY XÚC</b><small>HYUNDAI EQUIPMENT</small></span></a>
-      <button class="menu-toggle" @click="menuOpen = !menuOpen" :aria-expanded="menuOpen" aria-label="Mở menu">☰</button>
-      <nav class="main-nav" :class="menuOpen && 'is-open'" @click="menuOpen = false">
-        <a class="active" href="/">Trang chủ</a><a href="/products.html">Sản phẩm</a><a href="/about.html">Giới thiệu</a><a href="/services.html">Dịch vụ</a><a href="/news.html">Tin tức</a><a href="/contact.html">Liên hệ</a>
-      </nav>
-      <a class="button button-dark header-cta" href="/contact.html">Nhận tư vấn <span>↗</span></a>
-    </div>
-  </header>
+  <div class="topline"><div class="container topline-inner"><span>MÁY XÚC HYUNDAI VIỆT NAM <i>/</i> Giải pháp cho công trình</span><div class="topline-links"><a data-contact="phone" href="/contact.html">Hotline: <b data-phone-text>0xxx xxx xxx</b></a><span>•</span><a data-contact="email" href="/contact.html">sales@example.vn</a></div></div></div>
+  <header class="site-header" x-data="{ menuOpen: false }"><div class="container header-inner">
+    <a class="brand" href="/" aria-label="Máy xúc Hyundai Việt Nam"><span class="brand-wordmark">HYUNDAI</span><span class="brand-copy"><small>MÁY XÚC · VIỆT NAM</small></span></a>
+    <button class="menu-toggle" @click="menuOpen = !menuOpen" :aria-expanded="menuOpen" aria-label="Mở menu">☰</button>
+    <nav class="main-nav" :class="menuOpen && 'is-open'" @click="menuOpen = false"><a class="active" href="/">Trang chủ</a><a href="/products.html">Máy xúc</a><a href="/about.html">Giới thiệu</a><a href="/services.html">Dịch vụ</a><a href="/news.html">Tin tức</a><a href="/contact.html">Liên hệ</a></nav>
+    <a class="button button-yellow header-cta" href="/contact.html">Liên hệ tư vấn</a>
+  </div></header>
 
   <main>
-    <section class="hero">
-      <div class="hero-image"></div><div class="hero-shade"></div>
-      <div class="container hero-content">
-        <div class="eyebrow light"><span></span> MÁY XÚC HYUNDAI</div>
-        <h1>Sức mạnh vươn xa.<br><em>Hiệu quả từng giờ.</em></h1>
-        <p>Khám phá các dòng máy xúc Hyundai cho công trình, hạ tầng và khai thác. Chọn đúng thiết bị cho nhu cầu vận hành của bạn.</p>
-        <div class="hero-actions"><a class="button button-yellow" href="/products.html">Khám phá sản phẩm <span>↗</span></a><a class="text-link light-link" href="/contact.html">Tư vấn chọn máy <span>→</span></a></div>
-        <div class="hero-index"><b>01</b><span></span> 03</div>
-      </div>
-      <div class="hero-caption">BUILT FOR THE GROUNDWORK</div>
-    </section>
+    <section class="hero hero-split"><div class="container hero-layout"><div class="hero-content"><div class="eyebrow light"><span></span> MÁY XÚC HYUNDAI TẠI VIỆT NAM</div><h1>Sức mạnh bền bỉ.<br>Vững mọi công trình.</h1><p>Khám phá các dòng máy xúc Hyundai. Lựa chọn phù hợp cho hiệu suất, độ bền và nhu cầu vận hành của bạn.</p><div class="hero-actions"><a class="button button-yellow" href="/products.html">Xem máy xúc</a><a class="button button-outline-light" href="/contact.html">Liên hệ tư vấn</a></div><div class="hero-categories">BÁNH XÍCH <span>/</span> BÁNH LỐP <span>/</span> MINI</div></div><div class="hero-visual"><img src="/images/hero-excavator.jpg" alt="Máy xúc Hyundai hoạt động tại công trường" fetchpriority="high"><span class="image-caption">ẢNH THAM KHẢO · HYUNDAI</span></div></div></section>
 
-    <section class="trust-strip"><div class="container trust-inner"><span class="trust-label">ĐỒNG HÀNH CÙNG CÔNG TRÌNH</span><div><b>01</b> Dòng máy đa dạng</div><div><b>02</b> Thông tin rõ ràng</div><div><b>03</b> Tư vấn theo nhu cầu</div><div><b>04</b> Hỗ trợ nhanh chóng</div></div></section>
+    <section class="section container category-section"><div class="section-title"><div class="eyebrow"><span></span> DANH MỤC MÁY XÚC</div><h2>Đúng dòng máy. Đúng nhu cầu.</h2><p>Từ không gian nhỏ đến những công trình quy mô lớn, khám phá dòng máy phù hợp với công việc của bạn.</p></div><div class="category-grid" data-category-grid>
 
-    <section class="section container category-section">
-      <div class="section-heading"><div><div class="eyebrow"><span></span> DANH MỤC MÁY XÚC</div><h2>Tìm cỗ máy phù hợp<br>với <em>công việc của bạn.</em></h2></div><a class="text-link" href="/products.html">Tất cả sản phẩm <span>↗</span></a></div>
-      <div class="category-grid">
-        <a class="category-card category-crawler" href="/products.html?category=crawler"><div class="category-number">01 / 03</div><div><h3>Máy xúc<br>bánh xích</h3><span>Ổn định trên địa hình phức tạp <b>↗</b></span></div><div class="category-machine crawler-art"></div></a>
-        <a class="category-card category-wheeled" href="/products.html?category=wheeled"><div class="category-number">02 / 03</div><div><h3>Máy xúc<br>bánh lốp</h3><span>Linh hoạt trên đường công trường <b>↗</b></span></div><div class="category-machine wheeled-art"></div></a>
-        <a class="category-card category-mini" href="/products.html?category=mini"><div class="category-number">03 / 03</div><div><h3>Máy xúc<br>mini</h3><span>Gọn gàng trong không gian hẹp <b>↗</b></span></div><div class="category-machine mini-art"></div></a>
-      </div>
-    </section>
 
-    <section class="featured-section">
-      <div class="container section">
-        <div class="section-heading"><div><div class="eyebrow"><span></span> SẢN PHẨM NỔI BẬT</div><h2>Hiệu suất mạnh mẽ.<br><em>Sẵn sàng làm việc.</em></h2></div><a class="text-link" href="/products.html">Xem toàn bộ máy xúc <span>↗</span></a></div>
-        <div class="product-grid" data-product-grid="featured"><div class="loading-state">Đang tải sản phẩm...</div></div>
-      </div>
-    </section>
 
-    <section class="about-band"><div class="container about-layout"><div class="about-image"><img src="/images/crawler-excavator.png" alt="Máy xúc Hyundai bánh xích tại công trường" loading="lazy"><span class="image-tag">HYUNDAI<br><b>EXCAVATORS</b></span></div><div class="about-copy"><div class="eyebrow light"><span></span> MÁY XÚC CHO CÔNG TRÌNH</div><h2>Chọn thiết bị tốt.<br><em>Vững tiến độ thi công.</em></h2><p>Máy xúc Hyundai phục vụ nhiều quy mô thi công với lựa chọn máy bánh xích, bánh lốp và mini. Tìm hiểu thông tin từng model để chọn thiết bị phù hợp với mặt bằng và công việc.</p><a class="button button-yellow" href="/about.html">Tìm hiểu thêm <span>↗</span></a></div></div></section>
+    </div></section>
 
-    <section class="section container service-preview"><div class="section-heading"><div><div class="eyebrow"><span></span> HỖ TRỢ KHÁCH HÀNG</div><h2>Hỗ trợ xuyên suốt<br><em>hành trình sử dụng.</em></h2></div><p class="section-intro">Từ bước tìm hiểu sản phẩm đến chăm sóc thiết bị, đội ngũ tư vấn sẵn sàng hỗ trợ theo nhu cầu thực tế.</p></div><div class="service-grid"><a href="/services.html#tu-van"><span class="service-icon">↗</span><small>01 / TƯ VẤN</small><h3>Chọn máy theo nhu cầu</h3><p>Trao đổi về điều kiện công trường, quy mô và yêu cầu công việc.</p></a><a href="/services.html#bao-tri"><span class="service-icon">⌁</span><small>02 / BẢO DƯỠNG</small><h3>Chăm sóc thiết bị</h3><p>Thông tin hỗ trợ bảo dưỡng, phụ tùng và dịch vụ kỹ thuật.</p></a><a href="/services.html#van-hanh"><span class="service-icon">◉</span><small>03 / VẬN HÀNH</small><h3>Hỗ trợ sử dụng</h3><p>Liên hệ để được hướng dẫn và giải đáp các câu hỏi về máy.</p></a></div></section>
+    <section class="featured-section"><div class="section container"><div class="section-title"><div class="eyebrow"><span></span> LỰA CHỌN NỔI BẬT</div><h2>Máy xúc Hyundai tiêu biểu</h2><p>Thông số tham khảo. Liên hệ để nhận cấu hình và báo giá theo nhu cầu.</p></div><div class="product-grid featured-grid" data-product-grid="featured"><div class="loading-state">Đang tải sản phẩm...</div></div><a class="button button-yellow section-button" href="/products.html">Xem tất cả máy xúc <span>→</span></a></div></section>
 
-    <section class="contact-banner"><div class="container contact-banner-inner"><div><div class="eyebrow light"><span></span> BẠN ĐANG TÌM MÁY XÚC?</div><h2>Cùng chọn chiếc máy<br><em>đúng với công việc.</em></h2></div><a class="button button-yellow" href="/contact.html">Liên hệ tư vấn <span>↗</span></a></div></section>
+    <section class="section container about-band"><div class="about-layout"><div class="about-image"><img src="/images/crawler-excavator.png" alt="Máy xúc Hyundai bánh xích" loading="lazy"><span class="image-caption">HYUNDAI · EXCAVATOR</span></div><div class="about-copy"><div class="eyebrow"><span></span> VỀ CHÚNG TÔI</div><h2>Tập trung vào máy xúc.<br>Đồng hành cùng bạn.</h2><p>Chúng tôi kết nối khách hàng với giải pháp máy xúc Hyundai phù hợp, từ bước tìm hiểu sản phẩm đến hỗ trợ kỹ thuật trong quá trình sử dụng.</p><ul><li><b>01</b> Tư vấn theo nhu cầu thực tế</li><li><b>02</b> Thông tin sản phẩm rõ ràng</li><li><b>03</b> Đồng hành sau khi chọn máy</li></ul><a class="button button-yellow" href="/about.html">Tìm hiểu về chúng tôi <span>→</span></a></div></div></section>
+
+    <section class="services-section"><div class="section container"><div class="section-title"><div class="eyebrow"><span></span> HỖ TRỢ TOÀN DIỆN</div><h2>Không chỉ là một chiếc máy</h2><p>Giữ công trình vận hành liền mạch với hỗ trợ từ đội ngũ tư vấn.</p></div><div class="service-grid"><a href="/services.html#tu-van"><small>01</small><h3>Tư vấn chọn máy</h3><p>So sánh cấu hình và tư vấn dòng máy theo địa hình, công việc, quy mô công trình.</p><span>Tìm hiểu dịch vụ <i>→</i></span></a><a href="/services.html#phu-tung"><small>02</small><h3>Phụ tùng máy xúc</h3><p>Hỗ trợ tra cứu phụ tùng theo model và số máy.</p><span>Tìm hiểu dịch vụ <i>→</i></span></a><a href="/services.html#bao-duong"><small>03</small><h3>Bảo dưỡng & kỹ thuật</h3><p>Tư vấn lịch bảo dưỡng, kiểm tra và xử lý vấn đề kỹ thuật.</p><span>Tìm hiểu dịch vụ <i>→</i></span></a></div></div></section>
+
+    <section class="video-section"><div class="section container"><div class="section-title"><div class="eyebrow"><span></span> GÓC NHÌN THỰC TẾ</div><h2>Khám phá sức mạnh Hyundai</h2></div><div class="video-feature"><a class="video-image" href="https://www.youtube.com/results?search_query=Hyundai+HX220L+excavator" target="_blank" rel="noopener noreferrer" aria-label="Tìm video máy xúc Hyundai trên YouTube"><img src="/images/hero-excavator.jpg" alt="Máy xúc Hyundai tại công trường" loading="lazy"><small>VIDEO / HYUNDAI EXCAVATORS</small></a><div class="video-copy"><div class="eyebrow"><span></span> VIDEO GIỚI THIỆU</div><h3>Hyundai HX220L<br>Hiệu suất từ thực tế</h3><p>Quan sát khả năng vận hành và tìm hiểu các dòng máy xúc Hyundai tại công trình.</p><a class="button button-yellow" href="https://www.youtube.com/results?search_query=Hyundai+HX220L+excavator" target="_blank" rel="noopener noreferrer">Khám phá video <span>↗</span></a></div></div></div></section>
+
+    <section class="news-section"><div class="section container"><div class="section-title section-title-row"><div><div class="eyebrow"><span></span> TIN TỨC & KINH NGHIỆM</div><h2>Thông tin cho người làm công trình</h2></div><a class="text-link" href="/news.html">Xem tất cả bài viết <span>→</span></a></div><div class="news-grid"><article><a href="/article.html"><img src="/images/hero-excavator.jpg" alt="Chọn máy xúc phù hợp" loading="lazy"><small>KINH NGHIỆM / 15.05.2025</small><h3>Chọn máy xúc phù hợp với từng công trình</h3><span>Đọc bài viết →</span></a></article><article><a href="/article.html"><img src="/images/crawler-excavator.png" alt="Bảo dưỡng máy xúc" loading="lazy"><small>KỸ THUẬT / 15.05.2025</small><h3>5 lưu ý bảo dưỡng máy xúc Hyundai</h3><span>Đọc bài viết →</span></a></article><article><a href="/article.html"><img src="/images/wheeled-excavator.jpg" alt="Máy xúc bánh lốp Hyundai" loading="lazy"><small>SẢN PHẨM / 15.05.2025</small><h3>Tìm hiểu dòng máy xúc bánh lốp Hyundai</h3><span>Đọc bài viết →</span></a></article></div><p class="editorial-note">Bài viết mẫu. Hãy thay bằng nội dung đã được xác nhận trước khi phát hành.</p></div></section>
+
+    <section class="contact-banner"><div class="container contact-banner-inner"><div><h2>Sẵn sàng cho công trình tiếp theo?</h2><p>Chia sẻ nhu cầu của bạn. Chúng tôi sẽ tư vấn dòng máy Hyundai phù hợp.</p></div><a class="button button-yellow" href="/contact.html">Liên hệ tư vấn <span>→</span></a></div></section>
   </main>
 
-  <footer id="contact" class="site-footer"><div class="container footer-main"><div class="footer-brand"><a class="brand brand-light" href="/"><span class="brand-mark">H</span><span class="brand-copy"><b>MÁY XÚC</b><small>HYUNDAI EQUIPMENT</small></span></a><p>Thông tin sản phẩm và tư vấn máy xúc Hyundai cho công trình của bạn.</p></div><div class="footer-column"><b>KHÁM PHÁ</b><a href="/products.html">Tất cả máy xúc</a><a href="/about.html">Giới thiệu</a><a href="/services.html">Dịch vụ</a><a href="/news.html">Tin tức</a></div><div class="footer-column"><b>LIÊN HỆ</b><a data-contact="phone" href="#">Điện thoại</a><a data-contact="email" href="#">Email</a><a data-contact="zaloUrl" href="#">Zalo</a><a data-contact="messengerUrl" href="#">Messenger</a></div><div class="footer-note"><span>HYUNDAI</span><p>Moving the world<br>forward.</p></div></div><div class="container footer-bottom"><span>© <span data-year></span> Máy xúc Hyundai</span><span>Thông tin cấu hình có thể thay đổi theo phiên bản.</span></div></footer>
+  <footer class="site-footer"><div class="container footer-main"><div class="footer-brand"><a class="brand brand-light" href="/"><span class="brand-wordmark">HYUNDAI</span><span class="brand-copy"><small>MÁY XÚC · VIỆT NAM</small></span></a><p>Máy xúc Hyundai cho công trình Việt.<br>Tư vấn lựa chọn máy, phụ tùng và kỹ thuật.</p></div><div class="footer-column"><b>KHÁM PHÁ</b><a href="/products.html?category=crawler">Máy xúc bánh xích</a><a href="/products.html?category=wheeled">Máy xúc bánh lốp</a><a href="/products.html?category=mini">Máy xúc mini</a><a href="/news.html">Tin tức & kinh nghiệm</a></div><div class="footer-column"><b>KẾT NỐI VỚI CHÚNG TÔI</b><a data-contact="phone" href="#">Hotline: 0xxx xxx xxx</a><a data-contact="email" href="#">Email: sales@example.vn</a><div>Zalo: <a data-contact="zaloUrl" href="#">[Link Zalo]</a> · Messenger: <a data-contact="messengerUrl" href="#">[Link Messenger]</a></div><span data-site-value="address">Địa chỉ: [Cập nhật showroom tại Việt Nam]</span></div></div><div class="container footer-bottom"><span>© <span data-year></span> Hyundai Việt Nam · Nội dung và thông số máy minh họa.</span><span>Thông tin liên hệ, ảnh, cấu hình cần được xác nhận trước khi sử dụng.</span></div></footer>
   <div class="quick-contact" data-quick-contact aria-label="Liên hệ nhanh"></div>
 </body>
 </html>

@@ -2,7 +2,7 @@
 
 Website giới thiệu máy xúc Hyundai, chạy hoàn toàn bằng các file tĩnh. Alpine.js cung cấp tương tác menu mobile; JavaScript xử lý danh mục, lọc, tìm kiếm và chi tiết máy. Không có backend, tài khoản quản trị hay cơ sở dữ liệu.
 
-Alpine.js 3.14.9 được lưu cục bộ tại `public/vendor/alpine.min.js`, nên phần tương tác không cần tải thư viện từ CDN khi khách truy cập.
+Alpine.js 3.14.9 được lưu cục bộ tại `vendor/alpine.min.js`, nên phần tương tác không cần tải thư viện từ CDN khi khách truy cập.
 
 ## Chạy thử
 
@@ -17,7 +17,7 @@ Chạy lệnh trong thư mục project rồi mở `http://localhost:4173`.
 ## Cập nhật nội dung
 
 - Sửa danh sách máy trong `data/products.json`.
-- Thay ảnh trong `public/images/` và sửa trường `image` trong JSON.
+- Thay ảnh trong `images/` và sửa trường `image` trong JSON.
 - Điền số điện thoại, email, Zalo và Messenger trong `data/site.json`. Để trống kênh nào thì nút tương ứng sẽ không hiển thị.
 - Nội dung mới được đưa lên website sau khi cập nhật file và deploy lại.
 
