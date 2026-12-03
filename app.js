@@ -185,7 +185,6 @@ function setupProductDetail(products) {
         <div><dt>${safe(row.label)}</dt><dd>${safe(row.value)}</dd></div>`).join("")}</dl>
         ${product.specNote ? `<p class="spec-source-note">${safe(product.specNote)}</p>` : ""}
         ${product.sourceNote ? `<p class="spec-source-meta">${safe(product.sourceNote)}</p>` : ""}
-        ${product.sourceUrl ? `<a class="spec-source-link" href="${safe(product.sourceUrl)}" target="_blank" rel="noopener noreferrer">Nguồn thông số <span>↗</span></a>` : ""}
       </section>`
     : "";
   host.innerHTML = `
