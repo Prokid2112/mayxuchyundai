@@ -20,4 +20,4 @@ Five wheeled excavator models and product gallery images were imported from thes
 - https://mayxuchyundai.vn/products/may-xuc-dao-banh-lop-hyundai-r210w-9s-gau-0-92m3
 - https://mayxuchyundai.vn/products/may-xuc-lop-hyundai
 
-Files are stored under `images/products/`. Confirm image rights and current specifications before publishing commercially.
+Product gallery files are stored in one subfolder per model under `images/`, named `image_1`, `image_2`, and so on. The gallery paths in `data/products.json` point to these folders. When multiple product records use the same model name but have different galleries, the folder name also includes the product ID to keep the sets separate. Confirm image rights and current specifications before publishing commercially.
