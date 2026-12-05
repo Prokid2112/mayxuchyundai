@@ -9,7 +9,7 @@ Alpine.js 3.14.9 được lưu cục bộ tại `vendor/alpine.min.js`, nên ph�
 Mở thư mục này bằng VS Code và chạy với Live Server, hoặc dùng bất kỳ static file server nào. Không mở `index.html` trực tiếp bằng `file://` vì trình duyệt chặn việc đọc dữ liệu JSON.
 
 ```powershell
-py -m http.server 4173
+py server.py
 ```
 
 Chạy lệnh trong thư mục project rồi mở `http://localhost:4173`.
