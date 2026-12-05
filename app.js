@@ -1,5 +1,5 @@
-const PRODUCTS_URL = "/data/products.json";
-const SITE_URL = "/data/site.json";
+const PRODUCTS_URL = "./data/products.json";
+const SITE_URL = "./data/site.json";
 
 const safe = (value = "") => String(value).replace(/[&<>"']/g, (char) => ({
   "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
@@ -7,14 +7,14 @@ const safe = (value = "") => String(value).replace(/[&<>"']/g, (char) => ({
 
 const productCard = (product) => `
   <article class="product-card" data-product-card data-category="${safe(product.category)}" data-search="${safe(`${product.name} ${product.model} ${product.categoryLabel}`.toLowerCase())}">
-    <a class="product-image" href="/product?id=${encodeURIComponent(product.id)}" aria-label="Xem ${safe(product.name)}">
+    <a class="product-image" href="./product.html?id=${encodeURIComponent(product.id)}" aria-label="Xem ${safe(product.name)}">
       <img src="${safe(product.image)}" alt="${safe(product.name)}" loading="lazy">
     </a>
     <div class="product-card-content">
       <div class="product-category">${safe(product.categoryLabel)}</div>
-      <h3><a href="/product?id=${encodeURIComponent(product.id)}">${safe(product.name)}</a></h3>
+      <h3><a href="./product.html?id=${encodeURIComponent(product.id)}">${safe(product.name)}</a></h3>
       <div class="product-specs"><span><small>Trọng lượng</small><b>${safe(product.weight)}</b></span><span><small>Công suất</small><b>${safe(product.power)}</b></span><span><small>Dung tích gầu</small><b>${safe(product.bucket)}</b></span></div>
-      <a class="product-card-cta" href="/product?id=${encodeURIComponent(product.id)}">Xem chi tiết <b>→</b></a>
+      <a class="product-card-cta" href="./product.html?id=${encodeURIComponent(product.id)}">Xem chi tiết <b>→</b></a>
     </div>
   </article>`;
 
@@ -81,7 +81,7 @@ function setupCategoryCards(products) {
     if (!categories.has(product.category)) categories.set(product.category, product);
   });
   host.innerHTML = Array.from(categories.entries()).map(([category, product], index) => `
-    <a class="category-card" href="/products?category=${encodeURIComponent(category)}">
+    <a class="category-card" href="./products.html?category=${encodeURIComponent(category)}">
       <img src="${safe(product.image)}" alt="${safe(product.categoryLabel)} Hyundai" loading="lazy">
       <div class="category-card-text"><b>${String(index + 1).padStart(2, "0")} / ${safe(product.categoryLabel)}</b>
         <p>${products.filter((item) => item.category === category).length} m\u1eabu s\u1ea3n ph\u1ea9m trong danh m\u1ee5c</p>
@@ -165,7 +165,7 @@ function setupProductDetail(products) {
   if (!host) return;
   const product = products.find((item) => item.id === new URLSearchParams(window.location.search).get("id"));
   if (!product) {
-    host.innerHTML = '<div class="empty-state"><h2>Không tìm thấy sản phẩm</h2><p>Máy xúc này có thể đã được gỡ khỏi danh mục.</p><a class="button button-dark" href="/products">Quay lại danh mục</a></div>';
+    host.innerHTML = '<div class="empty-state"><h2>Không tìm thấy sản phẩm</h2><p>Máy xúc này có thể đã được gỡ khỏi danh mục.</p><a class="button button-dark" href="./products.html">Quay lại danh mục</a></div>';
     return;
   }
   document.title = `${product.name} | Máy xúc Hyundai`;
@@ -191,7 +191,7 @@ function setupProductDetail(products) {
       <div class="detail-gallery"><div class="detail-visual"><img data-gallery-main src="${safe(gallery[0])}" alt="${safe(product.name)}"></div>${galleryMarkup}</div>
       <div class="detail-copy"><div class="eyebrow"><span></span> ${safe(product.categoryLabel)}</div><div class="detail-model">MODEL / ${safe(product.model)}</div><h1>${safe(product.name)}</h1><p class="detail-description">${safe(product.description)}</p><div class="detail-price"><span>GIÁ BÁN</span><b>Liên hệ báo giá</b></div>
         <div class="detail-spec-grid"><div><small>TRỌNG LƯỢNG</small><b>${safe(product.weight)}</b></div><div><small>CÔNG SUẤT</small><b>${safe(product.power)}</b></div><div><small>DUNG TÍCH GẦU</small><b>${safe(product.bucket)}</b></div></div>
-        <div class="detail-actions"><a class="button button-yellow" href="/contact">Liên hệ tư vấn <span>→</span></a><a class="text-link" href="/products">← Trở lại danh mục</a></div>
+        <div class="detail-actions"><a class="button button-yellow" href="./contact.html">Liên hệ tư vấn <span>→</span></a><a class="text-link" href="./products.html">← Trở lại danh mục</a></div>
         <p class="data-disclaimer">Ảnh tham khảo. Vui lòng xác nhận cấu hình và thông số thực tế trước khi đặt mua.</p>
       </div>${specificationMarkup}
     </div>`;
